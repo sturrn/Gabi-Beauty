@@ -250,6 +250,36 @@ app.get("/api/admin/solicitacoes", exigirAdmin, (req, res) => {
     }
 });
 
+app.delete("/api/admin/solicitacoes/:id", validarOrigem, exigirAdmin, (req, res) => {
+    try {
+        const solicitacoes = lerSolicitacoes();
+        const encontradas = solicitacoes.filter(item => item.id === req.params.id);
+        if (!encontradas.length) {
+            return res.status(404).json({ erro: "Solicitação não encontrada." });
+        }
+        const restantes = solicitacoes.filter(item => item.id !== req.params.id);
+        fs.writeFileSync(
+            ARQUIVO_SOLICITACOES,
+            restantes.length ? `${restantes.map(item => JSON.stringify(item)).join("\n")}\n` : "",
+            { encoding: "utf8", mode: 0o600 }
+        );
+        return res.json({ mensagem: "Solicitação removida." });
+    } catch (erro) {
+        console.error("Erro ao remover solicitação:", erro);
+        return res.status(500).json({ erro: "Não foi possível remover a solicitação." });
+    }
+});
+
+app.delete("/api/admin/solicitacoes", validarOrigem, exigirAdmin, (req, res) => {
+    try {
+        fs.writeFileSync(ARQUIVO_SOLICITACOES, "", { encoding: "utf8", mode: 0o600 });
+        return res.json({ mensagem: "Todas as solicitações foram removidas." });
+    } catch (erro) {
+        console.error("Erro ao limpar solicitações:", erro);
+        return res.status(500).json({ erro: "Não foi possível remover as solicitações." });
+    }
+});
+
 app.get("/admin", (req, res) => {
     res.sendFile(path.join(DIRETORIO_PUBLICO, "admin.html"));
 });

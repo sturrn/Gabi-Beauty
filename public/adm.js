@@ -129,7 +129,26 @@ if (lista) {
       whatsapp.href = `https://wa.me/55${telefone}`;
       whatsapp.target = "_blank";
       whatsapp.rel = "noopener noreferrer";
-      rodape.appendChild(whatsapp);
+      const remover = criarElemento("button", "adm-btn adm-remover", "Remover");
+      remover.type = "button";
+      remover.addEventListener("click", async () => {
+        if (!window.confirm(`Remover a solicitação de ${item.nome}?`)) return;
+        remover.disabled = true;
+        try {
+          await requisicao(`${API_ADMIN}/solicitacoes/${encodeURIComponent(item.id)}`, {
+            method: "DELETE",
+            body: "{}"
+          });
+          await carregarSolicitacoes();
+        } catch (erro) {
+          mostrarErro(erro.message);
+          remover.disabled = false;
+        }
+      });
+      const acoes = criarElemento("div", "adm-acoes-item");
+      acoes.appendChild(whatsapp);
+      acoes.appendChild(remover);
+      rodape.appendChild(acoes);
       card.appendChild(rodape);
       lista.appendChild(card);
     });
@@ -146,6 +165,22 @@ if (lista) {
   }
 
   document.getElementById("btnAtualizar").addEventListener("click", carregarSolicitacoes);
+  document.getElementById("btnLimpar").addEventListener("click", async () => {
+    const botao = document.getElementById("btnLimpar");
+    if (!window.confirm("Remover todas as solicitações? Essa ação não pode ser desfeita.")) return;
+    botao.disabled = true;
+    try {
+      await requisicao(`${API_ADMIN}/solicitacoes`, {
+        method: "DELETE",
+        body: "{}"
+      });
+      await carregarSolicitacoes();
+    } catch (erro) {
+      mostrarErro(erro.message);
+    } finally {
+      botao.disabled = false;
+    }
+  });
   document.getElementById("btnSair").addEventListener("click", async () => {
     try {
       await requisicao(`${API_ADMIN}/logout`, { method: "POST", body: "{}" });
