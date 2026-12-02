@@ -1,25 +1,26 @@
 /*/um molho avassalador*/
 @import url(' https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&display=swap ');
- 
+
 /*Tipografia - Rony*/
-@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap%27%27);
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap%27)
- 
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap%27');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
- 
+
 body {
   background-color: black;
   color: white;
 }
- 
+
 html {
   scroll-behavior: smooth;
 }
- 
+
 :root {
   --ouro: #D4AF37;
   --luz-dourada: #F5E5A8;
@@ -29,45 +30,45 @@ html {
   --cinza: #AAAAAA;
   --linha: #373737;
   --painel: #191919;
- 
+
   /*FONTE*/
   --titulo:
 }
- 
+
 /*Galeria*/
 #subGaleria {
   text-align: center;
   font-size: 35px;
   margin: 60px 0 40px;
- 
+
 }
- 
+
 #subGaleria strong {
   color: #d9b52e;
 }
- 
+
 #galeria {
   padding: 20px 60px 60px;
 }
- 
+
 #pai {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
- 
+
 .filhos {
   background-color: #1c1c1c;
   border: 1px solid #333;
   padding: 10px;
   border-radius: 20px;
 }
- 
+
 .filhos p {
   color: #d9b52e;
   font-size: 12px;
 }
- 
+
 .filhos img {
   width: 90%;
   height: 550px;
@@ -76,14 +77,14 @@ html {
   justify-self: center;
   border-radius: 10px;
 }
- 
+
 /*pagina inicial */
 a {
   color: inherit;
   text-decoration: none;
- 
+
 }
- 
+
 header {
   min-height: 82px;
   padding: 0 5.5%;
@@ -96,30 +97,30 @@ header {
   position: relative;
   z-index: 10;
 }
- 
+
 header h1 {
   font: 900 29px 'Barlow Condensed', sans-serif;
   letter-spacing: 1px;
   white-space: nowrap;
 }
- 
+
 header h1 span {
   color: var(--ouro);
   padding: 0 5px;
 }
- 
+
 nav {
   display: flex;
   align-items: center;
   gap: 25px;
 }
- 
+
 a{
   display: flex;
   gap: 12px;
   margin-bottom: 10px;
 }
- 
+
 nav a {
   font: 10px 'DM Mono', monospace;
   letter-spacing: 1px;
@@ -127,11 +128,11 @@ nav a {
   transition: color 0.3s ease;
   font-size: 13px;
 }
- 
+
 nav a:hover {
   color: var(--ouro);
 }
- 
+
 .nav-reserva {
   padding: 13px 17px;
   border: 1px solid var(--ouro);
@@ -141,12 +142,12 @@ nav a:hover {
   white-space: nowrap;
   transition: background 0.3s ease, color 0.3s ease;
 }
- 
+
 .nav-reserva:hover {
   background: var(--ouro);
   color: var(--preto);
 }
- 
+
 .menu {
   display: none;
   background: none;
@@ -155,7 +156,7 @@ nav a:hover {
   font-size: 27px;
   cursor: pointer;
 }
- 
+
 .hero {
   min-height: 650px;
   padding: 65px 8%;
@@ -167,7 +168,7 @@ nav a:hover {
   position: relative;
   isolation: isolate;
 }
- 
+
 .herói::before {
   content: "";
   position: absolute;
@@ -181,7 +182,7 @@ nav a:hover {
   pointer-events: none;
   z-index: -1;
 }
- 
+
 .hero-frase {
   display: flex;
   flex-direction: column;
@@ -190,7 +191,7 @@ nav a:hover {
   position: relative;
   z-index: 2;
 }
- 
+
 .frase {
   color: var(--ouro);
   font: 500 11px 'DM Mono', monospace;
@@ -198,7 +199,7 @@ nav a:hover {
   margin-bottom: 23px;
   text-transform: uppercase;
 }
- 
+
 .hero-frase h1 {
   font: 900 clamp(48px, 6vw, 85px)/0.95 "Cormorant Garamond", serif;
   letter-spacing: -1.5px;
@@ -206,12 +207,12 @@ nav a:hover {
   max-width: 650px;
   text-transform: uppercase;
 }
- 
+
 .hero-frase h1 strong {
   color: var(--ouro);
   font-weight: 900;
 }
- 
+
 .hero-frase2 {
   font-size: 14px;
   line-height: 1.8;
@@ -219,14 +220,14 @@ nav a:hover {
   max-width: 390px;
   margin-bottom: 30px;
 }
- 
+
 .hero-actions {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 24px;
 }
- 
+
 .btn-agendar {
   display: inline-flex;
   align-items: center;
@@ -237,18 +238,18 @@ nav a:hover {
   color: var(--preto);
   font: 700 10px 'DM Mono', monospace;
   letter-spacing: 1px;
- 
+
 }
- 
+
 .btn-agendar:hover {
   background: var(--branco);
   transform: translateY(-3px);
 }
- 
+
 .btn-agendar span {
   font-size: 16px;
 }
- 
+
 .btn-agenda {
   display: inline-block;
   padding-bottom: 7px;
@@ -257,14 +258,14 @@ nav a:hover {
   font: 10px 'DM Mono', monospace;
   letter-spacing: 0.5px;
   transition: color 0.3s ease,
- 
+
 }
- 
+
 .btn-agenda:hover {
   color: var(--ouro);
   border-color: var(--ouro);
 }
- 
+
 .tribal-mark {
   position: absolute;
   right: 4%;
@@ -275,22 +276,22 @@ nav a:hover {
   z-index: 2;
   pointer-events: none;
 }
- 
+
 .border-y {
   border-top: 1px solid var(--linha);
   border-bottom: 1px solid var(--linha);
 }
- 
+
 .border-gray-800 {
   border-color: #373737;
 }
- 
+
 .letreiro {
   display: flex;
   width: max-content;
   white-space: nowrap;
 }
- 
+
 .letreiro span {
   display: inline-block;
   margin: 0 32px;
@@ -299,90 +300,90 @@ nav a:hover {
   color: var(--branco);
   text-transform: uppercase;
 }
- 
+
 /*parte de baixo da pagina inicial*/
 /* SERVIÇOS */
- 
+
 .servicos {
   background-color: #111;
   color: white;
   padding: 60px;
 }
- 
+
 .titulo-servicos {
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 25px;
 }
- 
+
 .subtitulo {
   color: #d9b52e;
   font-size: 10px;
   letter-spacing: 2px;
 }
- 
+
 .titulo-servicos h2 {
   font-size: 35px;
 }
- 
+
 .titulo-servicos h2 em {
   color: #d9b52e;
 }
- 
+
 .titulo-servicos a {
   color: white;
   font-size: 10px;
   text-decoration: none;
 }
- 
+
 .cards-servicos {
   display: flex;
   gap: 10px;
 }
- 
+
 .card {
   background-color: #191919;
   border: 1px solid #333;
   padding: 20px;
   flex: 1;
- 
+
 }
- 
+
 .card span {
   color: #d9b52e;
   font-size: 10px;
 }
- 
+
 .desenho {
   text-align: center;
   font-size: 30px;
   margin: 15px;
 }
- 
+
 .dourado {
   color: #d9b52e;
 }
- 
+
 .branco {
   color: white;
 }
- 
+
 .card h3 {
   font-size: 15px;
 }
- 
+
 .card p {
   color: #aaa;
   font-size: 11px;
 }
- 
+
 .card a {
   color: #d9b52e;
   font-size: 10px;
   text-decoration: none;
 }
- 
+
 .agendamento {
   background-color: #d9b52e;
   color: #111;
@@ -391,19 +392,19 @@ nav a:hover {
   justify-content: space-between;
   align-items: center;
 }
- 
+
 .agendamento h2 {
   font-size: 30px;
 }
- 
+
 .agendamento h2 em {
   color: white;
 }
- 
+
 .agendamento .subtitulo {
   color: #333;
 }
- 
+
 .botao {
   background-color: white;
   color: #111;
@@ -411,15 +412,15 @@ nav a:hover {
   text-decoration: none;
   font-size: 10px;
 }
- 
+
 .estrela {
   font-size: 55px;
   color: #edcf65;
 }
- 
- 
+
+
 /* RODAPÉ */
- 
+
 .rodape {
   background-color: #111;
   color: white;
@@ -427,60 +428,60 @@ nav a:hover {
   display: flex;
   justify-content: space-between;
   align-items: center;
- 
+
 }
- 
+
 .logo {
   color: white;
   text-decoration: none;
   font-weight: bold;
 }
- 
+
 .logo span {
   color: #d9b52e;
 }
- 
+
 .rodape p,
 .rodape a {
   font-size: 10px;
 }
- 
+
 .links-rodape {
   display: flex;
   gap: 15px;
 }
- 
+
 .links-rodape a {
   color: #aaa;
   text-decoration: none;
 }
- 
+
 /*sobre*/
- 
- 
+
+
 #sobre_mim {
   padding-top: 40px;
   text-align: center;
 }
- 
+
 #sobre_mim h3 {
   padding-left: 80px;
   padding-right: 80px;
 }
- 
+
 #sobre_mim img {
   border-radius: 70px;
   border: var(--ouro);
   width: 400px;
   height: 400px;
 }
- 
+
 #sobre_inf img {
   border-radius: 70px;
   border: var(--ouro);
   width: 500px;
 }
- 
+
 .card {
   border-bottom: var(--ouro) solid;
   padding: 20px;
@@ -492,48 +493,48 @@ nav a:hover {
   align-items: center;
   align-self: center;
   margin-bottom: 40px;
- 
- 
+
+
 }
- 
+
 .card h3 {
   font-size: 25px;
   font-weight: 100;
 }
- 
+
 .card:hover {
   transform: scale(1.02);
   transition: 0.5s;
 }
- 
+
 .card #imgg {
   margin-left:100px;
   width: 600px;
 }
- 
+
 #sobre_inf h2 {
   display: flex;
   justify-content: center;
   margin-bottom: 20px;
 }
- 
+
 .card p {
   font-size: 15px;
- 
+  
 }
- 
+
 .card a {
   font-size: 11px;
- 
+  
 }
- 
+
 .card span {
   font-size: 16px;
- 
+  
 }
- 
+
 /*Serviços*/
- 
+
 .hero-frase-servicos h1 {
   font: 900 clamp(48px, 6vw, 85px)/0.95 'Barlow Condensed', sans-serif;
   letter-spacing: -1.5px;
@@ -543,12 +544,12 @@ nav a:hover {
   margin-top: 40px;
   margin-bottom: 40px;
 }
- 
+
 .hero-frase-servicos h1 strong {
   color: var(--ouro);
   font-weight: 900;
 }
- 
+
 .sub-titulo {
   color: #ffffff;
   font-size: 1.8rem;
@@ -559,7 +560,7 @@ nav a:hover {
   border-bottom: 2px solid #d4af37;
   display: inline-block;
 }
- 
+
 .servico {
   display: grid;
   grid-template-columns: 1fr auto auto;
@@ -573,11 +574,11 @@ nav a:hover {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   transition: background-color 0.3s ease;
 }
- 
+
 strong {
   color: #d4af37;
 }
- 
+
 .servico h3 {
   grid-area: price;
   font-size: 1.4rem;
@@ -586,24 +587,24 @@ strong {
   white-space: nowrap;
   justify-self: end;
 }
- 
+
 .servico p {
   grid-area: details;
   color: #a0a0a0;
   font-size: 0.95rem;
 }
- 
+
 .servico p+p {
   grid-area: duration;
 }
- 
+
 .servicos {
   background-color: #0d0d0d;
   color: #e0e0e0;
   line-height: 1.6;
   padding: 20px 8%;
 }
- 
+
 /* Estilização do Botão Agendar dentro do card */
 .servico button {
   grid-area: btn;
@@ -621,12 +622,12 @@ strong {
   white-space: nowrap;
   justify-self: end;
 }
- 
+
 .servico button:hover {
   background-color: #f1c40f;
   transform: translateY(-2px);
 }
- 
+
 .servico a {
   grid-area: btn;
   background-color: #d4af37;
@@ -643,18 +644,18 @@ strong {
   white-space: nowrap;
   justify-self: end;
 }
- 
+
 .servico a:hover {
   background-color: #f1c40f;
   transform: translateY(-2px);
 }
- 
+
 .sidebar {
     height: 100vh;
     width: 0;
     position: fixed;
     top: 0;
-    right: 0;
+    right: 0; 
     left: auto;
     background-color: var(--painel);
     overflow-x: hidden;
@@ -665,6 +666,10 @@ strong {
     border-left: 1px solid var(--linha);
     z-index: 1000;
     box-shadow: -5px 0 25px rgba(0, 0, 0, 0.8);
+}
+
+.sidebar.aberto {
+  width: 250px;
 }
  
 .sidebar a {
@@ -681,9 +686,9 @@ strong {
 .sidebar a:not(.fechar):hover {
     color: var(--ouro);
     background-color: rgba(212, 175, 55, 0.05);
- 
+
 }
- 
+
 .sidebar .fechar {
     position: absolute;
     top: 20px;
@@ -692,11 +697,11 @@ strong {
     color: var(--ouro);
     cursor: pointer;
 }
- 
+
 /* ---------------------------------------------------------------------- */
- 
+
 /* FORMULÁRIO */
- 
+
 #formAgendamento {
   background-color: #1c1c1c;
   color: #fff;
@@ -708,20 +713,20 @@ strong {
   gap: 15px;
   border: 1px solid #383838;
 }
- 
+
 #formAgendamento h2 {
   color: #f4c247;
   font-size: 30px;
   text-transform: uppercase;
 }
- 
+
 #formAgendamento label {
   color: #f4c247;
   font-size: 13px;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
- 
+
 #formAgendamento input,
 #formAgendamento select,
 #formAgendamento textarea {
@@ -732,7 +737,7 @@ strong {
   font-family: inherit;
   outline: none;
 }
- 
+
 #formAgendamento button {
   background-color: #f4c247;
   color: #171717;
@@ -742,23 +747,23 @@ strong {
   cursor: pointer;
   transition: 0.3s;
 }
- 
+
 #formAgendamento button:hover {
   background-color: #fff;
 }
- 
+
 .observacoes-form h3 {
   color: #f4c247;
   font-size: 16px;
   letter-spacing: 2px;
   margin-bottom: 15px;
 }
- 
+
 .observacoes-form p {
   color: #ccc;
   font-size: 13px;
 }
- 
+
 .observacoes-form {
   border-top: 1px solid #f4c247;
   background-color: #1c1c1c;
@@ -770,20 +775,20 @@ strong {
   flex-direction: column;
   gap: 15px;
   border: 1px solid #383838;
- 
+
 }
- 
+
 /* ---------------------------------------------------------------------- */
 :root {
   interpolate-size: allow-keywords;
 }
- 
+
 details::details-content {
   block-size: 0;
   overflow: hidden;
   transition: block-size 0.3s ease, content-visibility 0.3s allow-discrete;
 }
- 
+
 details[open]::details-content {
   block-size: auto;
 }
@@ -795,7 +800,7 @@ details[open]::details-content {
   transition: 30s;
   max-width: 684.11px;
 }
- 
+
 summary {
   font-size: 25px;
   border-bottom: #9e770dc9 solid;
@@ -803,7 +808,7 @@ summary {
   border-radius: 10px;
   margin-bottom: 15px;
 }
- 
+
 .pDeles {
   max-width: 684.11px;
   margin: 10px;
@@ -812,33 +817,33 @@ summary {
   border-radius: 5px;
   font-size: 20px;
 }
- 
+
 #h1Details {
   display: flex;
   justify-content: center;
   margin-bottom: 50px;
   margin-top: 50px;
 }
- 
- 
- 
- 
+
+
+
+
 /*SERVIÇOS*/
-@media (max-width: 600px) {
- 
+@media (max-width: 900px) {
+
   nav,
   .nav-reserva {
     display: none;
   }
- 
+
   .menu {
     display: block;
   }
- 
+
   .hero-frase-servicos h1 {
     font-size: 3.2rem;
   }
- 
+
   .servico {
     grid-template-columns: 1fr;
     grid-template-areas:
@@ -850,369 +855,186 @@ summary {
     gap: 10px;
     align-items: start;
   }
- 
+
   .servico h3 {
     justify-self: start;
     margin-top: 2px;
   }
- 
+
   .servico button {
     justify-self: stretch;
     margin-top: 10px;
     text-align: center;
   }
- 
+
   .tribal-mark {
    position: fixed;
    left: 2%;
   }
-}
- 
-/* ---------------------------------------------------------------------- */
- 
- 
-@media(max-width: 600px) {
-  body {
-    font-size: 17px;
-    line-height: 1.55;
+
+  header {
+    min-height: 70px;
+    padding: 0 20px;
   }
- 
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  #galeria {
+    padding: 20px;
+  }
+
+  #pai {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .filhos img {
+    width: 100%;
+    height: 420px;
+  }
+
+  #formAgendamento,
+  .observacoes-form {
+    width: calc(100% - 40px);
+    max-width: 600px;
+  }
+}
+
+/* ---------------------------------------------------------------------- */
+
+
+@media(max-width: 600px) {
   nav,
   .nav-reserva {
     display: none;
   }
- 
+
   .menu {
     display: block;
-    min-width: 44px;
-    min-height: 44px;
   }
- 
-  header {
-    min-height: 70px;
-    padding: 10px 5%;
-    gap: 10px;
-  }
- 
-  header h1 {
-    font-size: clamp(24px, 8vw, 32px);
-  }
- 
-  .sidebar {
-    max-width: 85vw;
-  }
- 
   .hero {
-    grid-template-columns: minmax(0, 1fr);
-    min-height: 0;
-    padding: 42px 6% 48px;
-    gap: 0;
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding: 45px 20px;
   }
- 
-  .hero-frase {
-    width: 100%;
-    padding-top: 32px;
-  }
- 
-  .frase {
-    margin-bottom: 16px;
-    font-size: 13px;
-    letter-spacing: 3px;
-  }
- 
+
   .hero-frase h1 {
-    max-width: 100%;
-    margin-bottom: 18px;
-    font-size: clamp(40px, 11vw, 56px);
-    line-height: 1;
-    letter-spacing: -0.7px;
-    overflow-wrap: anywhere;
+    font-size: clamp(38px, 14vw, 52px);
   }
- 
-  .hero-frase2 {
-    margin-bottom: 22px;
-    font-size: 17px;
-  }
- 
+
   .hero-actions {
-    width: 100%;
-    flex-direction: column;
     align-items: stretch;
-    gap: 10px;
   }
- 
-  .btn-agendar {
-    width: 100%;
-    min-height: 52px;
-    justify-content: space-between;
-    padding: 15px 18px;
-    font-size: 12px;
-  }
- 
+
+  .btn-agendar,
   .btn-agenda {
-    min-height: 44px;
-    align-self: flex-start;
-    align-items: center;
-    font-size: 13px;
+    width: 100%;
   }
- 
-  .tribal-mark {
-    position: absolute;
-    right: 0;
-    left: auto;
-    top: 0;
-    font-size: 42px;
-  }
- 
+
   .servicos {
-    padding: 28px 5%;
+    padding: 40px 20px;
   }
- 
-  .servicos > a:first-child {
-    display: inline-flex;
-    min-height: 44px;
-    align-items: center;
-    margin-bottom: 16px;
-    font-size: 13px;
-  }
- 
+
   .cards-servicos {
     flex-direction: column;
-    gap: 14px;
   }
- 
+
   .card {
     width: 100%;
     max-width: none;
-    grid-template-columns: 1fr;
   }
- 
-  .card h3 {
-    font-size: 20px;
-  }
- 
-  .card p {
-    font-size: 16px;
-    line-height: 1.5;
-  }
- 
-  .card span {
-    font-size: 13px;
-  }
- 
-  .card a {
-    min-height: 40px;
-    align-items: center;
-    font-size: 13px;
-  }
- 
-  .subtitulo {
-    font-size: 12px;
-  }
- 
-  .agendamento {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 20px;
-    padding: 28px 5%;
-  }
- 
-  .agendamento h2 {
-    font-size: clamp(24px, 7vw, 30px);
-  }
- 
-  .botao {
-    min-height: 48px;
-    padding: 15px 18px;
-    font-size: 12px;
-  }
- 
-  .estrela {
-    display: none;
-  }
- 
-  .rodape {
-    flex-direction: column;
-    gap: 10px;
-    padding: 20px 5%;
-    text-align: center;
-  }
- 
-  .rodape a {
-    margin-bottom: 0;
-  }
- 
-  .rodape p,
-  .rodape a {
-    font-size: 15px;
-  }
- 
-  .rodape .logo {
-    font-size: 20px;
-  }
- 
-  .rodape .links-rodape a {
-    min-height: 44px;
-    align-items: center;
-    font-size: 16px;
-  }
- 
-  #subGaleria {
-    margin: 36px 16px 24px;
-    font-size: clamp(26px, 8vw, 34px);
-  }
- 
-  #galeria {
-    padding: 12px 4% 40px;
-  }
- 
-  #pai {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-  }
- 
-  .filhos {
-    min-width: 0;
-    padding: 10px;
-    border-radius: 16px;
-  }
- 
-  .filhos p {
-    margin-bottom: 6px;
-    font-size: 14px;
-  }
- 
+
   .filhos img {
-    display: block;
     width: 100%;
-    height: auto;
-    aspect-ratio: 4 / 5;
+    height: 280px;
     object-fit: cover;
     object-position: center;
     border-radius: 8px;
+    
   }
- 
-  .hero-frase-servicos h1 {
-    margin: 30px 0;
-    font-size: clamp(34px, 10vw, 52px);
+  #pai  {
+    grid-template-columns: 1fr;
   }
- 
-  .servico {
-    padding: 18px 0;
+
+  #galeria {
+    padding: 10px 20px 40px;
   }
- 
-  .servico h2 {
-    font-size: 1.25rem;
-    overflow-wrap: anywhere;
+
+  .agendamento {
+    padding: 30px 20px;
+    gap: 20px;
   }
- 
-  .servico p {
-    font-size: 1rem;
-    line-height: 1.55;
-    overflow-wrap: anywhere;
+
+  .estrela {
+    display: none;
   }
- 
-  .servico a,
-  .servico button {
-    justify-self: stretch;
-    justify-content: center;
-    min-height: 44px;
-    margin-top: 6px;
-    font-size: 14px;
+
+  .rodape {
+    flex-direction: column;
+    gap: 12px;
+    padding: 30px 20px;
     text-align: center;
   }
- 
-  .sub-titulo {
-    max-width: 100%;
-    margin: 30px 0 12px;
-    font-size: 1.4rem;
-    overflow-wrap: anywhere;
-  }
- 
-  summary {
-    font-size: clamp(18px, 5.5vw, 22px);
-    line-height: 1.45;
-    padding: 14px;
-  }
- 
-  .pDeles {
-    max-width: none;
-    margin: 8px 0;
-    padding: 12px;
-    font-size: 17px;
-    line-height: 1.6;
-  }
- 
-  #h1Details {
-    margin: 32px 16px;
-    font-size: clamp(25px, 8vw, 32px);
-    text-align: center;
-  }
- 
-  #paiDetails {
-    width: calc(100% - 32px);
-    max-width: none;
-    margin: 0 auto;
-  }
- 
+
   #formAgendamento,
   .observacoes-form {
     width: calc(100% - 32px);
-    max-width: none;
-    margin: 28px auto;
-    padding: 22px 18px;
+    margin: 24px auto;
+    padding: 22px 16px;
   }
- 
-  #formAgendamento h2 {
-    font-size: clamp(26px, 8vw, 32px);
+
+  summary {
+    font-size:20px;
   }
- 
-  #formAgendamento label {
-    font-size: 15px;
+
+  .pDeles {
+    max-width:500px;
   }
- 
-  #formAgendamento input,
-  #formAgendamento select,
-  #formAgendamento textarea {
-    width: 100%;
-    min-width: 0;
-    font-size: 17px;
+
+  .card {
+    grid-template-columns:1fr;
+    align-items:center;
+    justify-self:center;
+    max-width:500px;
+
   }
- 
-  #formAgendamento button {
-    min-height: 48px;
-    font-size: 16px;
+
+  .card #imgg {
+    display:flex;
+    justify-content:center;
+    justify-self:center;
+    align-items:center;
+    align-self:center;
+    margin-left:0;
+    padding:5px;
+    width:250px;
+    height:250px;
+    
   }
- 
-  .observacoes-form p {
-    font-size: 15px;
-    line-height: 1.55;
+
+   .card #imggg {
+    display:flex;
+    justify-content:center;
+    justify-self:center;
+    align-items:center;
+    align-self:center;
+    margin-left:0;
+    padding:10px;
+    width:250px;
+    height:250px;
+    
   }
- 
-  #sobre_mim,
+
+  .card h3 {
+    font-size:16px;
+  }
+
   #sobre_inf {
-    padding: 24px 5%;
-    flex-direction: column;
+    flex-direction:column;
+    justify-self:center;
+    
   }
- 
-  #sobre_mim h3 {
-    padding: 0;
-  }
- 
-  #sobre_mim img,
-  #sobre_inf img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-  }
- 
-  .card #imgg,
-  .card #imggg {
-    width: 100%;
-    max-width: 320px;
-    height: auto;
-    margin: 0 auto;
-    padding: 8px;
-  }
- 
+
+
 }
