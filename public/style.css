@@ -256,7 +256,7 @@ nav a:hover {
   color: var(--branco);
   font: 10px 'DM Mono', monospace;
   letter-spacing: 0.5px;
-  transition: color 0.3s ease,
+  transition: color 0.3s ease, border-color 0.3s ease;
 
 }
 
@@ -947,12 +947,30 @@ summary {
   }
 
   .hero-actions {
+    width: 100%;
     align-items: stretch;
+    flex-direction: column;
+    gap: 12px;
   }
 
   .btn-agendar,
   .btn-agenda {
     width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+  }
+
+  .hero-actions > a {
+    margin-bottom: 0;
+  }
+
+  .btn-agenda {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 16px;
+    border: 1px solid #555555;
+    text-align: center;
   }
 
   .servicos {
@@ -972,6 +990,12 @@ summary {
   .sub-titulo {
     font-size: clamp(1.35rem, 6vw, 1.8rem);
     margin-top: 36px;
+  }
+
+  .servico h2 {
+    font-size: clamp(1.15rem, 5vw, 1.4rem);
+    line-height: 1.25;
+    text-align: left;
   }
 
   .cards-servicos {
