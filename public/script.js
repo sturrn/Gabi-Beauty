@@ -52,7 +52,7 @@ if (form) {
  
     function opcao(id) {
       var s = document.getElementById(id);
-      return s && s.value ? s.options[s.selectedIndex].text : "";
+      return s && s.value ? s.value : "";
     }
  
     var nome = valor("nome");

@@ -549,6 +549,13 @@ nav a:hover {
   font-weight: 900;
 }
 
+.servicos-conteudo {
+  background-color: #0d0d0d;
+  color: #e0e0e0;
+  line-height: 1.6;
+  padding: 20px 8%;
+}
+
 .sub-titulo {
   color: #ffffff;
   font-size: 1.8rem;
@@ -574,6 +581,12 @@ nav a:hover {
   transition: background-color 0.3s ease;
 }
 
+.servico h2 {
+  grid-area: title;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 strong {
   color: #d4af37;
 }
@@ -591,6 +604,8 @@ strong {
   grid-area: details;
   color: #a0a0a0;
   font-size: 0.95rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .servico p+p {
@@ -729,11 +744,15 @@ strong {
 #formAgendamento input,
 #formAgendamento select,
 #formAgendamento textarea {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   background-color: #292929;
   color: white;
   border: 1px solid #444;
-  padding: 14px;
+  padding: 12px;
   font-family: inherit;
+  font-size: 14px;
   outline: none;
 }
 
@@ -844,7 +863,7 @@ summary {
   }
 
   .servico {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "title"
       "price"
@@ -864,6 +883,11 @@ summary {
     justify-self: stretch;
     margin-top: 10px;
     text-align: center;
+  }
+
+  .servico a {
+    justify-self: stretch;
+    justify-content: center;
   }
 
   .tribal-mark {
@@ -935,6 +959,21 @@ summary {
     padding: 40px 20px;
   }
 
+  .servicos-conteudo {
+    padding: 32px 16px;
+  }
+
+  .hero-frase-servicos h1 {
+    font-size: clamp(2.5rem, 10vw, 3.2rem);
+    margin-top: 24px;
+    margin-bottom: 28px;
+  }
+
+  .sub-titulo {
+    font-size: clamp(1.35rem, 6vw, 1.8rem);
+    margin-top: 36px;
+  }
+
   .cards-servicos {
     flex-direction: column;
   }
@@ -981,6 +1020,13 @@ summary {
     width: calc(100% - 32px);
     margin: 24px auto;
     padding: 22px 16px;
+  }
+
+  #formAgendamento input,
+  #formAgendamento select,
+  #formAgendamento textarea {
+    padding: 10px 8px;
+    font-size: 13px;
   }
 
   summary {
