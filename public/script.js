@@ -22,11 +22,9 @@ if (window.gsap) {
 
 function toggleMenu() {
   const menu = document.getElementById("menuLateral");
-  if (menu.style.width === "250px") {
-    menu.style.width = "0";
-  } else {
-    menu.style.width = "250px";
-  }
+  if (!menu) return;
+  const aberto = menu.classList.toggle("aberto");
+  menu.setAttribute("aria-hidden", aberto ? "false" : "true");
 }
 
 //agendar
@@ -101,7 +99,10 @@ if (form) {
       observacoes: obs
     };
 
-    var novaJanela = window.open("about:blank", "_blank");
+    var novaJanela = window.open("", "_blank");
+    if (novaJanela) {
+      novaJanela.document.write("<title>Abrindo WhatsApp...</title><p style=\"font-family:sans-serif\">Abrindo o WhatsApp...</p>");
+    }
     try {
       var resposta = await fetch("/api/solicitacoes", {
         method: "POST",

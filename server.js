@@ -104,7 +104,14 @@ function iguais(a, b) {
 
 function validarOrigem(req, res, next) {
     const origem = req.get("origin");
-    if (origem && origem !== `${req.protocol}://${req.get("host")}`) {
+    if (!origem) return next();
+    try {
+        const urlOrigem = new URL(origem);
+        const host = req.get("host");
+        if (urlOrigem.host !== host) {
+            return res.status(403).json({ erro: "Origem não permitida." });
+        }
+    } catch {
         return res.status(403).json({ erro: "Origem não permitida." });
     }
     return next();
@@ -252,6 +259,7 @@ app.get(["/painel", "/DashAdm.html"], (req, res) => {
     return res.sendFile(path.join(DIRETORIO_PUBLICO, "DashAdm.html"));
 });
 
+app.use("/fotos", express.static(path.join(__dirname, "fotos")));
 app.use(express.static(DIRETORIO_PUBLICO));
 
 app.listen(PORT, "0.0.0.0", () => {
