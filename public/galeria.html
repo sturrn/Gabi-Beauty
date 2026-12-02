@@ -11,19 +11,29 @@
 <body>
   <body id="sobre_body">
    <header>
-        <h1>BELLA <span>✳</span>NAILS</h1>
+        <h1>GABI <span>✳</span>BEAUTY</h1>
 
         <nav>
             <a href="index.html">Inicio</a>
             <a href="servicos.html">Serviços</a>
             <a href="galeria.html">Galeria</a>
             <a href="Agendar.html">Agendar</a>
-            <a href="sobre.html">Sobre mim</a>
-            <a href="duvidas.html">duvidas</a>
+            <a href="duvidas.html">Dúvidas</a>
         </nav>
-        
+       
         <a class="nav-reserva" href="agendar.html">RESERVAR ↗</a>
-        <button class="menu" aria-label="Abrir menu">☰</button>
+
+        <button class="menu" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+       
+
+        <div id="menuLateral" class="sidebar">
+            <a href="javascript:void(0)" class="fechar" onclick="toggleMenu()">&times;</a>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="duvidas.html">Dúvidas</a>
+        </div>
     </header>
 
     <main>
@@ -35,11 +45,13 @@
                 <div class="filhos">
                     <p>1</p>
                     <img src="/fotos/1000289428.webp" alt="imagem">
+                   
                 </div>
 
                 <div class="filhos">
                     <p>2</p>
                     <img src="/fotos/1000289745.jpg" alt="">
+                   
                 </div>
 
                 <div class="filhos">
@@ -82,7 +94,16 @@
         </section>
     </main>
 
+    <footer class="rodape">
+        <a href="index.html" class="logo">GABI<span>✳</span>BEAUTY</a>
+        <p>Feito com atitude. © 2026</p>
+        <div class="links-rodape">
+            <a href="agendar.html">Agendamento ↗</a>
+        </div>
+    </footer>
 
+    <script src="script.js"></script>
+    
 </body>
 
 </html>

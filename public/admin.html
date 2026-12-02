@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Administração | Bella Nails</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="adm.css">
+</head>
+<body class="adm-body">
+    <header>
+        <a class="logo" href="index.html">BELLA<span>✳</span>NAILS</a>
+        <a class="nav-reserva" href="index.html">VOLTAR AO SITE ↗</a>
+    </header>
+
+    <main class="adm-login">
+        <form id="formLogin" class="adm-card">
+            <span class="adm-kicker">ACESSO RESTRITO</span>
+            <h1>Área administrativa</h1>
+            <p class="adm-sub">Entre para ver as solicitações recebidas pelo WhatsApp.</p>
+
+            <label for="usuario">Usuário</label>
+            <input type="text" id="usuario" autocomplete="username" maxlength="100"
+                   autocapitalize="none" spellcheck="false" required>
+
+            <label for="senha">Senha</label>
+            <input type="password" id="senha" autocomplete="current-password" maxlength="200" required>
+
+            <label class="adm-check" for="mostrarSenha">
+                <input type="checkbox" id="mostrarSenha"> Mostrar senha
+            </label>
+
+            <p id="erro" class="adm-erro" role="alert" hidden></p>
+            <button type="submit" id="btnEntrar">Entrar no painel</button>
+        </form>
+    </main>
+
+    <script src="adm.js"></script>
+</body>
+</html>

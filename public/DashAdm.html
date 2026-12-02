@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Painel administrativo | Bella Nails</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="adm.css">
+</head>
+<body class="adm-body">
+    <header class="adm-header">
+        <a class="logo" href="index.html">BELLA<span>✳</span>NAILS</a>
+        <button type="button" id="btnSair" class="adm-btn adm-btn-outline">Sair</button>
+    </header>
+
+    <main class="adm-painel">
+        <div class="adm-titulo">
+            <div>
+                <span class="adm-kicker">PAINEL ADMINISTRATIVO</span>
+                <h1>Solicitações para WhatsApp</h1>
+                <p id="resumo" class="adm-sub">Carregando...</p>
+            </div>
+            <button id="btnAtualizar" class="adm-btn" type="button">Atualizar</button>
+        </div>
+
+        <p id="erro" class="adm-erro" role="alert" hidden></p>
+
+        <section id="lista" class="adm-lista" aria-live="polite"></section>
+    </main>
+
+    <script src="adm.js"></script>
+</body>
+</html>

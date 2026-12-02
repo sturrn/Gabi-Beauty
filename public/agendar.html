@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>GABI <span>✳</span>BEAUTY</h1>
+ 
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="duvidas.html">Dúvidas</a>
+        </nav>
+       
+        <a class="nav-reserva" href="agendar.html">RESERVAR ↗</a>
+ 
+        <button class="menu" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+       
+ 
+        <div id="menuLateral" class="sidebar">
+            <a href="javascript:void(0)" class="fechar" onclick="toggleMenu()">&times;</a>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="duvidas.html">Dúvidas</a>
+        </div>
+    </header>
+   
+   <form id="formAgendamento" novalidate>
+    <h2>Agende seu horário</h2>
+ 
+    <label for="nome">Nome completo:</label>
+    <input type="text" id="nome" placeholder="Seu nome" maxlength="80">
+ 
+    <label for="telefone">WhatsApp:</label>
+    <input type="tel" id="telefone" placeholder="(00) 00000-0000" maxlength="20">
+ 
+    <label for="servico">Serviço desejado:</label>
+    <select id="servico">
+        <option value="" selected>Selecione um serviço...</option>
+        <option value="Alongamento em gel molde F1 - R$90,00">Alongamento em gel molde F1 - R$90,00</option>
+        <option value="Banho de gel - R$70,00">Banho de gel - R$70,00</option>
+        <option value="Blindagem - R$50,00">Blindagem - R$50,00</option>
+    </select>
+ 
+    <label for="servico2">Aplicações e manutenções:</label>
+    <select id="servico2">
+        <option value="" selected>Selecione um serviço...</option>
+        <option value="Nova aplicação / aplicação pela primeira vez">Nova aplicação / aplicação pela primeira vez</option>
+        <option value="Manutenção 15 dias - R$65,00">Manutenção 15 dias - R$65,00</option>
+        <option value="Manutenção 20 dias - R$75,00">Manutenção 20 dias - R$75,00</option>
+        <option value="Manutenção 30 dias ou mais - Remoção e nova aplicação">Manutenção 30 dias ou mais - Remoção e nova aplicação</option>
+    </select>
+ 
+    <label for="servico3">Esmaltação em gel:</label>
+    <select id="servico3">
+        <option value="" selected>Selecione um serviço...</option>
+        <option value="Esmaltação em gel - Mão - R$50,00">Mão - R$50,00</option>
+        <option value="Esmaltação em gel - Pé - R$45,00">Pé - R$45,00</option>
+        <option value="Esmaltação em gel - Mão e pé - R$65,00">Mão e pé - R$65,00</option>
+    </select>
+ 
+    <label for="servico4">Manicure comum:</label>
+    <select id="servico4">
+        <option value="" selected>Selecione um serviço...</option>
+        <option value="Manicure comum - R$15,00">Manicure comum - R$15,00</option>
+    </select>
+ 
+    <label for="adicionais">Adicionais:</label>
+    <select id="adicionais">
+        <option value="Nenhum">Nenhum</option>
+        <option value="Nail art - R$10,00">Nail art - R$10,00</option>
+        <option value="Flor 3D - R$5,00 o par">Flor 3D - R$5,00 o par</option>
+        <option value="Unha quebrada - R$2,00 cada">Unha quebrada - R$2,00 cada</option>
+        <option value="Remoção do alongamento - R$30,00">Remoção do alongamento - R$30,00</option>
+    </select>
+ 
+    <label for="data">Data desejada:</label>
+    <input type="date" id="data">
+ 
+    <label for="horario">Horário desejado:</label>
+    <input type="time" id="horario" min="14:00" max="18:00" step="1800">
+ 
+    <label for="observacoes">Observações:</label>
+    <textarea id="observacoes" maxlength="300" placeholder="Conte-nos se deseja algo específico..."></textarea>
+ 
+    <button type="submit">Enviar agendamento</button>
+</form>
+ 
+<div class="observacoes-form">
+    <h3>Informacoes importantes!</h3>
+ 
+    <p>* Não trabalhamos com esmalte comum, apenas esmaltação em gel.</p>
+    <p>* Os valores de manutenção podem variar conforme o procedimento</p>
+    <p>* Manutenções com 30 dias ou mais exigem remoção e nova aplicação.</p>
+    <p>* Os adicionais podem alterar o valor final do serviço.</p>
+    <p>* O agendamento estará sujeito à confirmação de disponibilidade.</p>
+</div>
+ 
+ 
+<footer class="rodape">
+    <a href="index.html" class="logo">GABI<span>✳</span>BEAUTY</a>
+    <p>Feito com atitude. © 2026</p>
+    <div class="links-rodape">
+    <a href="agendar.html">Agendamento ↗</a>
+    </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

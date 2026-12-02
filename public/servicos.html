@@ -6,122 +6,159 @@
     <title>Serviços</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="servicos">
 
     <header>
-        <h1>BELLA <span>✳</span>NAILS</h1>
+        <h1>GABI <span>✳</span>BEAUTY</h1>
 
-        <nav>
-            <a href="index.html">Inicio</a>
+      <nav>
+            <a href="index.html">Início</a>
             <a href="servicos.html">Serviços</a>
             <a href="galeria.html">Galeria</a>
-            <a href="Agendar.html">Agendar</a>
-            <a href="sobre.html">Sobre mim</a>
-            <a href="duvidas.html">duvidas</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="duvidas.html">Dúvidas</a>
         </nav>
-        
+       
         <a class="nav-reserva" href="agendar.html">RESERVAR ↗</a>
-        <button class="menu" aria-label="Abrir menu">☰</button>
+
+        <button class="menu" aria-label="Abrir menu" onclick="toggleMenu()">☰</button>
+       
+
+        <div id="menuLateral" class="sidebar">
+            <a href="javascript:void(0)" class="fechar" onclick="toggleMenu()">&times;</a>
+            <a href="index.html" >Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="agendar.html">Agendar</a>
+            <a href="duvidas.html">Dúvidas</a>
+        </div>
     </header>
 
-    <h1>Serviços e Valores</h1>
+    <div class="hero-frase-servicos">
+    <h1>Serviços e <strong>Valores</strong></h1>
+    </div>
 
-    <section>
+    <section class="servico">
     <h2>Alongamento em Gel Molde F1</h2>
     <h3>R$ 90,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem, esmaltação em gel e alonga as unhas. </p>
     <p><strong>Duração:</strong> De 3 a 4 horas</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
     
-    <section>
+    <section class="servico">
     <h2>Banho de Gel</h2>
     <h3>R$ 70,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem e esmaltação em gel, pra quem já tem as unhas grandes e quer mais resistência, ou pra quem tem elas curtas e quer deixar crescer sem quebrar.</p>
     <p><strong>Duração:</strong> De 2 a 3 horas</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Blindagem</h2>
     <h3>R$ 50,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem e esmaltação em gel, trás resistência mas nem tanto quanto o banho de gel, ajuda o esmalte comum a durar mais.</p>
     <p><strong>Duração:</strong> De 1 a 2hr</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <h1>Manutenção</h1>
+    <h1 class="sub-titulo">Manutenção</h1>
 
-    <section>
+    <section class="servico">
     <h2>Manutenção 15 dias</h2>
     <h3>R$ 65,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem e esmaltação em gel</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Manutenção 20 dias</h2>
     <h3>R$75,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem e esmaltação em gel</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Manutenção 30 ou mais dias</h2>
     <h3>R$75,00</h3>
     <p><strong>Detalhes:</strong> Será feito a remoção e uma nova aplicação</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Manutenção do banho de gel e da blindagem</h2>
+    <h3>R$75,00</h3>
     <p><strong>Detalhes:</strong> mesmo valor da aplicação</p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <h1>Esmaltação em gel</h1>
+    <h1 class="sub-titulo">Esmaltação em gel</h1>
 
-    <section>
+    <section class="servico">
     <h2>Mão</h2>
     <h3>R$ 50,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem. Uso o esmalte em gel e dura mais que o esmalte comum. </p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Pé</h2>
     <h3>R$ 45,00</h3>
     <p><strong>Detalhes:</strong> Inclui cutilagem. Uso o esmalte em gel e dura mais que o esmalte comum. </p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Mão e Pé</h2>
     <h3>R$ 65,00</h3>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Manicure Comum</h2>
     <h3>R$ 15,00</h3>
     <p><strong>Detalhes:</strong> faço apenas a cutilagem e lixo as unhas </p>
     <p><strong>OBSERVAÇÃO: NÃO TRABALHO COM ESMALTE COMUM APENAS EM GEL </strong> </p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <h1>Adicionais</h1>
+    <h1 class="sub-titulo">Adicionais</h1>
 
-    <section>
+    <section class="servico">
     <h2>Nail art</h2>
     <h3>R$ 10,00</h3>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Flor 3D</h2>
     <h3>R$ 5,00 - O par</h3>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Unha Quebrada</h2>
     <h3>R$2,00 - cada unha</h3>
+    <a href="agendar.html">Agendar</a>
     </section>
 
-    <section>
+    <section class="servico">
     <h2>Remoção do alongamento</h2>
     <h3>R$ 30,00</h3>
     <p><strong>Cuidado:</strong> melhor remover em segurança do que arrancar em casa </p>
+    <a href="agendar.html">Agendar</a>
     </section>
 
+     
+<footer class="rodape">
+    <a href="index.html" class="logo">GABI<span>✳</span>BEAUTY</a>
+    <p>Feito com atitude. © 2026</p>
+    <div class="links-rodape">
+    <a href="agendar.html">Agendamento ↗</a>
+    </div>
+</footer>
 
+<script src="script.js"></script>
 </body>
 </html>
