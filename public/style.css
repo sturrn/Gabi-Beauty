@@ -1106,5 +1106,104 @@ summary {
     
   }
 
+    .hero-mao {
+    margin-top: 20px;
+  }
 
+  .mao-svg {
+    width: min(80%, 300px);
+  }
+
+
+}
+
+
+/* ===== MÃO ANIMADA NO HERO ===== */
+.hero-mao {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+}
+
+/* brilho dourado atrás da mão */
+.hero-mao::before {
+  content: "";
+  position: absolute;
+  width: 80%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.22), transparent 70%);
+  animation: pulsoGlow 5s ease-in-out infinite;
+  z-index: -1;
+}
+
+.mao-svg {
+  width: min(100%, 430px);
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 25px 35px rgba(0, 0, 0, 0.6));
+  animation:
+    maoEntra 1.2s cubic-bezier(.2, .8, .2, 1) both,
+    maoFlutua 6s ease-in-out 1.2s infinite;
+}
+
+/* dedos balançando de leve */
+.dedo {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: dedoMexe 5s ease-in-out infinite;
+}
+
+/* brilho das unhas */
+.reflexo {
+  animation: brilhoUnha 3.5s ease-in-out infinite;
+}
+
+.diamante {
+  animation: brilhoUnha 2.5s ease-in-out infinite;
+}
+
+/* estrelinhas */
+.brilhinho {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: piscar 3s ease-in-out infinite;
+}
+
+@keyframes maoEntra {
+  from { opacity: 0; transform: translateY(60px) rotate(6deg); }
+  to   { opacity: 1; transform: translateY(0) rotate(0); }
+}
+
+@keyframes maoFlutua {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50%      { transform: translateY(-14px) rotate(-1.5deg); }
+}
+
+@keyframes dedoMexe {
+  0%, 100% { transform: rotate(0deg); }
+  50%      { transform: rotate(2.2deg); }
+}
+
+@keyframes brilhoUnha {
+  0%, 100% { opacity: 0.25; }
+  50%      { opacity: 0.85; }
+}
+
+@keyframes piscar {
+  0%, 100% { opacity: 0; transform: scale(0.4) rotate(0deg); }
+  50%      { opacity: 1; transform: scale(1) rotate(45deg); }
+}
+
+@keyframes pulsoGlow {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50%      { transform: scale(1.15); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mao-svg, .dedo, .reflexo, .diamante, .brilhinho, .hero-mao::before {
+    animation: none;
+  }
 }
