@@ -220,125 +220,6 @@ nav a:hover {
   margin-bottom: 30px;
 }
 
-.hero-hand {
-  position: relative;
-  width: min(100%, 560px);
-  aspect-ratio: 1;
-  justify-self: end;
-  display: grid;
-  place-items: center;
-  z-index: 1;
-}
-
-.hero-hand::before {
-  content: "";
-  position: absolute;
-  width: 72%;
-  height: 72%;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(212, 175, 55, .19) 0%, rgba(212, 175, 55, .06) 48%, transparent 70%);
-  animation: handGlow 4s ease-in-out infinite;
-}
-
-.hand-art {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  overflow: visible;
-  transform: rotate(-7deg);
-  filter: saturate(.92);
-}
-
-.hand-float {
-  transform-origin: 50% 86%;
-  animation: handFloat 4.8s ease-in-out infinite;
-}
-
-.nail {
-  transform-origin: center;
-  animation: nailShine 3.6s ease-in-out infinite;
-}
-
-.nail-yellow {
-  animation-delay: .9s;
-}
-
-.nail-black {
-  animation-delay: .25s;
-}
-
-.hand-orbit {
-  position: absolute;
-  border: 1px solid rgba(212, 175, 55, .22);
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.orbit-one {
-  width: 82%;
-  height: 82%;
-  animation: orbitSpin 18s linear infinite;
-}
-
-.orbit-two {
-  width: 62%;
-  height: 62%;
-  border-style: dashed;
-  border-color: rgba(255, 255, 255, .12);
-  animation: orbitSpin 24s linear infinite reverse;
-}
-
-.hand-sparkle {
-  position: absolute;
-  color: var(--ouro);
-  font-size: 23px;
-  text-shadow: 0 0 18px rgba(212, 175, 55, .8);
-  animation: sparkle 2.8s ease-in-out infinite;
-}
-
-.sparkle-one {
-  top: 14%;
-  right: 12%;
-}
-
-.sparkle-two {
-  bottom: 22%;
-  left: 8%;
-  font-size: 14px;
-  animation-delay: 1s;
-}
-
-.sparkle-three {
-  top: 35%;
-  right: 2%;
-  font-size: 10px;
-  animation-delay: 1.7s;
-}
-
-@keyframes handFloat {
-  0%, 100% { transform: translateY(0) rotate(0deg); }
-  50% { transform: translateY(-12px) rotate(-1.5deg); }
-}
-
-@keyframes handGlow {
-  0%, 100% { transform: scale(.92); opacity: .7; }
-  50% { transform: scale(1.06); opacity: 1; }
-}
-
-@keyframes nailShine {
-  0%, 72%, 100% { filter: brightness(1); }
-  82% { filter: brightness(1.35) drop-shadow(0 0 7px rgba(245, 229, 168, .6)); }
-}
-
-@keyframes orbitSpin {
-  to { transform: rotate(360deg); }
-}
-
-@keyframes sparkle {
-  0%, 100% { transform: scale(.65) rotate(0deg); opacity: .25; }
-  50% { transform: scale(1.15) rotate(20deg); opacity: 1; }
-}
-
 .hero-actions {
   display: flex;
   align-items: center;
@@ -1061,11 +942,6 @@ summary {
     padding: 45px 20px;
   }
 
-  .hero-hand {
-    width: min(92vw, 430px);
-    justify-self: center;
-    margin-top: 5px;
-  }
 
   .hero-frase h1 {
     font-size: clamp(38px, 14vw, 52px);
