@@ -220,6 +220,16 @@ nav a:hover {
   margin-bottom: 30px;
 }
 
+.hero-logo {
+  width: min(100%, 520px);
+  aspect-ratio: 1;
+  justify-self: end;
+  object-fit: cover;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.45);
+}
+
 .hero-actions {
   display: flex;
   align-items: center;
@@ -940,6 +950,13 @@ summary {
     grid-template-columns: 1fr;
     min-height: auto;
     padding: 45px 20px;
+    gap: 38px;
+  }
+
+  .hero-logo {
+    width: min(82vw, 340px);
+    justify-self: center;
+    margin: 0 auto;
   }
 
 
